@@ -363,7 +363,7 @@ dunevd10kt_1x8x6_3view_30deg_v6_auxdet_geo.GDML: @local::dunevd10kt_1x8x6_3view_
 dunevd10kt_1x8x6_3view_geo: @local::dunevd10kt_1x8x6_3view_v3_geo
 dunevd10kt_1x8x6_3view_30deg_geo: @local::dunevd10kt_1x8x6_3view_30deg_v6_geo
 dunevd10kt_1x8x6_3view_auxdet_geo: @local::dunevd10kt_1x8x6_3view_v3_auxdet_geo
-dunevd10kt_1x8x6_3view_30deg_auxdet_geo: @local::dunevd10kt_1x8x6_3view_30deg_v5_auxdet_geo
+dunevd10kt_1x8x6_3view_30deg_auxdet_geo: @local::dunevd10kt_1x8x6_3view_30deg_v6_auxdet_geo
 
 # temporarily assign workspace geometry
 dunevd10kt_geo : @local::dunevd10kt_1x6x6_geo
